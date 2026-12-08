@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sethu Residency — Comfort • Stay • Relax | Madurai 625001</title>
+  <meta name="description" content="Sethu Residency at 25A, West Tower Street, Madurai 625001. AC rooms available in the heart of Madurai, Tamil Nadu. Comfort • Stay • Relax." />
+  <meta name="keywords" content="Sethu Residency, Sethu Residency Madurai, West Tower Street Madurai, AC Rooms Madurai, Stay in Madurai, Meenakshi Amman Temple" />
+  <link rel="canonical" href="https://example.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Sethu Residency — Comfort • Stay • Relax | Madurai" />
+  <meta property="og:description" content="Experience Madurai with a comfortable stay at Sethu Residency, 25A, West Tower Street, Madurai 625001. AC rooms available." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/madurai-temple-aerial.jpg" />
+
+  <link rel="icon" type="image/png" href="assets/icons/logo.png" />
+  <link rel="apple-touch-icon" href="assets/icons/logo.png" />
+
+  <!-- Typography: Cormorant Garamond (Editorial Serif), Manrope (Supporting Sans), Noto Serif Tamil -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@500;600&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet Map CSS (API-key-free OpenStreetMap integration) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=20261208-1" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================================
+       01. WHITE WELCOME INTRODUCTION
+       ========================================================================= -->
+  <div id="welcome-intro" class="welcome-intro" role="dialog" aria-modal="true" aria-label="Welcome to Sethu Residency">
+    <div class="intro-inner">
+      <div class="intro-rule" aria-hidden="true"></div>
+
+      <p class="intro-tamil" lang="ta">வணக்கம்</p>
+      <p class="intro-kicker">Welcome to</p>
+      <h1 class="intro-title">SETHU RESIDENCY</h1>
+      <p class="intro-subtitle">COMFORT • STAY • RELAX</p>
+
+      <!-- Delicate geometric kolam-inspired line ornament -->
+      <svg class="intro-kolam" viewBox="0 0 120 40" fill="none" aria-hidden="true">
+        <path class="kolam-path" d="M10 20H44L60 6L76 20L60 34L44 20M76 20H110" stroke="#B99A50" stroke-width="1.2" />
+        <circle class="kolam-dot" cx="60" cy="20" r="2.5" fill="#233F68" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       02. HEADER & NAVIGATION
+       ========================================================================= -->
+  <header id="site-header" class="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="brand-mark" aria-label="Sethu Residency Home">
+        <img src="assets/icons/logo.png" alt="Sethu Residency logo" class="brand-logo-img" />
+        <span class="brand-name">SETHU RESIDENCY</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#the-lodge">The Residency</a></li>
+          <li><a href="#accommodation">Accommodation</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#discover-madurai">Discover Madurai</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#location">Location</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#booking" class="header-cta">Book / Enquire</a>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-top">
+        <span class="editorial-label">SETHU RESIDENCY · MADURAI</span>
+        <button type="button" id="mobile-close-btn" class="mobile-close-btn" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#the-lodge">01 · The Residency</a></li>
+          <li><a href="#accommodation">02 · Accommodation</a></li>
+          <li><a href="#amenities">03 · Amenities</a></li>
+          <li><a href="#experience">04 · Experience</a></li>
+          <li><a href="#discover-madurai">05 · Discover Madurai</a></li>
+          <li><a href="#gallery">06 · Gallery</a></li>
+          <li><a href="#location">07 · Location</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="#booking" class="btn-editorial btn-editorial--primary mobile-drawer-cta">Book / Enquire Now</a>
+        <p class="mobile-drawer-note">25A, West Tower Street, Madurai 625001, Tamil Nadu</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MAIN LANDING CONTENT
+       ========================================================================= -->
+  <main id="main-content">
+
+    <!-- 03. HERO SECTION — FULL-SCREEN CINEMATIC MADURAI EXPERIENCE -->
+    <section id="hero" class="hero-section">
+      <!-- Full-bleed background layer (Image + optional Video) -->
+      <div class="hero-bg-layer" aria-hidden="true">
+        <img
+          id="hero-bg-img"
+          class="hero-bg-media"
+          src="assets/images/madurai-temple-aerial.jpg"
+          alt="Aerial view of Arulmigu Meenakshi Sundaraswarar Temple gopurams and Madurai skyline"
+          width="1920"
+          height="1182"
+          fetchpriority="high"
+        />
+        <video
+          id="hero-bg-video"
+          class="hero-bg-media hero-bg-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="assets/images/madurai-temple-aerial.jpg"
+        >
+          <source src="assets/videos/new.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <!-- All Hero Content Centered Over Background -->
+      <div class="hero-overlay-inner">
+        <div class="hero-spacer" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="hero-kicker">MADURAI, TAMIL NADU · SETHU RESIDENCY</p>
+          <h2 class="hero-headline">
+            <span class="hero-line"><span>Discover Madurai.</span></span>
+            <span class="hero-line"><span><em>Stay with Comfort.</em></span></span>
+          </h2>
+          <p class="hero-description">
+            A welcoming place to stay while exploring the heritage of Madurai.
+          </p>
+          <div class="hero-ctas">
+            <a href="#the-lodge" class="btn-hero btn-hero--primary">
+              <span>Explore the Residency</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#booking" class="btn-hero btn-hero--outline">
+              <span>Enquire Now</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-bottom-bar">
+          <a href="#the-lodge" class="hero-scroll-indicator" aria-label="Scroll to The Residency section">
+            <span class="scroll-line"></span>
+            <span class="hero-meta-label">SCROLL TO DISCOVER</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. THE RESIDENCY — BRAND STORY -->
+    <section id="the-lodge" class="section-lodge">
+      <div class="container">
+        <div class="lodge-layout">
+          <div class="lodge-visuals reveal-on-scroll">
+            <figure class="lodge-primary-plate">
+              <img
+                src="assets/images/WhatsApp Image 2026-12-04 at 13.52.12 (1).jpeg"
+                alt="Sethu Residency sign above its street entrance on West Tower Street, Madurai"
+                loading="lazy"
+              />
+              <figcaption class="plate-caption editorial-label">SETHU RESIDENCY · WEST TOWER STREET</figcaption>
+            </figure>
+            <figure class="lodge-secondary-plate">
+              <img
+                src="rooms/WhatsApp Image 2026-11-26 at 14.18.24 (1).jpeg"
+                alt="Sethu Residency AC guest room with bed and wooden wardrobe"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+
+          <div class="lodge-editorial reveal-on-scroll">
+            <p class="editorial-label">01 · THE RESIDENCY — FRONT VIEW &amp; WELCOME</p>
+            <h2 class="section-heading">Comfort • Stay • Relax<br />in Madurai.</h2>
+            <div class="thin-divider"></div>
+            <p class="lodge-lead-quote">
+              “A welcoming place to relax at 25A, West Tower Street—right in the heart of Madurai.”
+            </p>
+            <p class="body-copy">
+              Sethu Residency offers AC rooms in central Madurai, placing you amidst the historic streets around West Tower Street while giving you a calm, comfortable space to return to.
+            </p>
+            <div class="lodge-meta-row">
+              <div>
+                <span class="editorial-label">ADDRESS</span>
+                <p class="meta-value">25A, West Tower Street, Madurai 625001</p>
+              </div>
+              <div>
+                <span class="editorial-label">ACCOMMODATION</span>
+                <p class="meta-value">AC Rooms Available</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. ACCOMMODATION — INTERACTIVE SHOWCASE -->
+    <section id="accommodation" class="section-accommodation">
+      <div class="container">
+        <div class="section-header-split reveal-on-scroll">
+          <div>
+            <p class="editorial-label">02 · ACCOMMODATION</p>
+            <h2 class="section-heading">Your comfort,<br />your stay.</h2>
+          </div>
+          <p class="body-copy section-header-note">
+            AC Rooms Available at Sethu Residency. Contact our desk directly for current room availability and stay arrangements.
+          </p>
+        </div>
+
+        <div class="room-showcase reveal-on-scroll" id="room-showcase">
+          <div class="room-selector" role="tablist" aria-label="Sethu Residency room views">
+            <button type="button" class="room-tab is-active" role="tab" aria-selected="true" data-room-index="0">
+              <span class="room-tab-num">01</span>
+              <span class="room-tab-name">Temple View AC Room · Gopuram View</span>
+              <span class="room-tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="room-tab" role="tab" aria-selected="false" data-room-index="1">
+              <span class="room-tab-num">02</span>
+              <span class="room-tab-name">Temple View AC Room · Window Outlook</span>
+              <span class="room-tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="room-tab" role="tab" aria-selected="false" data-room-index="2">
+              <span class="room-tab-num">03</span>
+              <span class="room-tab-name">Normal Room · Wooden Bed &amp; Wardrobe</span>
+              <span class="room-tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="room-tab" role="tab" aria-selected="false" data-room-index="3">
+              <span class="room-tab-num">04</span>
+              <span class="room-tab-name">Normal Room · TV &amp; Interior Comfort</span>
+              <span class="room-tab-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="room-stage" tabindex="0" aria-live="polite">
+            <div class="room-stage-media">
+              <img
+                id="room-stage-img"
+                src="rooms/Minimalist Bedroom with Temple View.png"
+                alt="Minimalist Sethu Residency bedroom overlooking Meenakshi Amman Temple gopuram"
+                loading="lazy"
+              />
+              <div class="room-stage-controls">
+                <button type="button" id="room-prev" class="stage-nav-btn" aria-label="Previous room photo">←</button>
+                <span id="room-counter" class="editorial-label">01 / 04</span>
+                <button type="button" id="room-next" class="stage-nav-btn" aria-label="Next room photo">→</button>
+              </div>
+            </div>
+
+            <div class="room-stage-info">
+              <div class="room-info-top">
+                <span id="room-category-label" class="editorial-label">CONFIRMED ACCOMMODATION · 01</span>
+                <h3 id="room-title" class="room-title">AC Rooms Available</h3>
+                <p id="room-desc" class="body-copy">
+                  Air-conditioned rooms at Sethu Residency with crisp white linens, wooden furnishings, and natural daylight—just steps from West Tower Street.
+                </p>
+              </div>
+              <dl class="room-specs">
+                <div>
+                  <dt>FEATURED AMENITIES</dt>
+                  <dd>Kids Play Area · Family Rooms · Travels Available (Pick up &amp; Drop) · Luggage Trolley Available · Separate Cupboards · Parking Available · 24/7 CCTV</dd>
+                </div>
+                <div>
+                  <dt>LOCATION</dt>
+                  <dd id="room-occupancy">25A, West Tower Street, Madurai 625001</dd>
+                </div>
+                <div>
+                  <dt>CONTACT (WHATSAPP &amp; PHONE)</dt>
+                  <dd id="room-amenities"><a href="https://wa.me/919790633100?text=Hello%20Sethu%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability." target="_blank" rel="noopener noreferrer" class="text-link">WhatsApp: <span class="phone-number">97906 33 100</span></a> · Call: <span class="phone-number">0452 333 100</span></dd>
+                </div>
+              </dl>
+              <div class="room-info-actions">
+                <a href="https://api.whatsapp.com/send?phone=919790633100&text=Hello%20Sethu%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability." target="_blank" rel="noopener noreferrer" id="room-enquire-btn" class="btn-editorial btn-editorial--primary">Enquire on WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROOM DIFFERENCE / COMPARISON SECTION -->
+        <div class="room-difference-wrapper reveal-on-scroll">
+          <div class="room-difference-intro">
+            <span class="editorial-label">CHOOSE YOUR PREFERENCE · ROOM COMPARISON</span>
+            <h3 class="room-diff-heading">Temple View Room vs Normal Room</h3>
+            <p class="body-copy">
+              Explore the difference between our sought-after Meenakshi Amman Temple View rooms and our quiet standard rooms—both equipped with full air-conditioning and family-friendly amenities.
+            </p>
+          </div>
+
+          <div class="room-difference-grid">
+            <!-- Card 1: Temple View Room -->
+            <article class="room-diff-card room-diff-card--temple">
+              <div class="room-diff-badge-wrap">
+                <span class="room-diff-badge room-diff-badge--highlight">DIRECT GOPURAM VIEW</span>
+                <span class="room-diff-badge">AC ROOM</span>
+              </div>
+              <div class="room-diff-media">
+                <img
+                  src="rooms/Minimalist Bedroom with Temple View.png"
+                  alt="Sethu Residency Temple View AC room looking directly out onto Meenakshi Amman Temple gopuram"
+                  loading="lazy"
+                />
+              </div>
+              <div class="room-diff-content">
+                <div class="room-diff-header">
+                  <span class="room-diff-subtitle">SIGNATURE EXPERIENCE</span>
+                  <h4 class="room-diff-title">Temple View AC Room</h4>
+                  <p class="body-copy room-diff-desc">
+                    Features direct, unobstructed window views of the majestic Arulmigu Meenakshi Amman Temple gopuram right from your room. Perfect for pilgrims, spiritual seekers, and travellers seeking an unforgettable Madurai landmark vista.
+                  </p>
+                </div>
+                <div class="room-diff-features">
+                  <h5 class="room-diff-features-title">Key Distinctions &amp; Features</h5>
+                  <ul class="room-feature-list">
+                    <li>
+                      <span class="feature-icon" aria-hidden="true">✓</span>
+                      <span><strong>View:</strong> Direct iconic gopuram vista through spacious panoramic window</span>
+                    </li>
+                    <li>
+                      <span class="feature-icon" aria-hidden="true">✓</span>
+                      <span><strong>Climate:</strong> Individual Split Air-Conditioning &amp; ceiling fan</span>
+                    </li>
+                    <li>
+                      <span class="feature-icon" aria-hidden="true">✓</span>
+                      <span><strong>Ambience:</strong> Inspiring morning sunlight &amp; illuminated evening gopuram sight</span>
+                    </li>
+                    <li>
+                      <span class="feature-icon" aria-hidden="true">✓</span>
+                      <span><strong>Furnishings:</strong> Solid wooden double bed, fresh linens &amp; bedside table</span>
+                    </li>
+                    <li>
+                      <span class="feature-icon" aria-hidden="true">✓</span>
+                      <span><strong>Bathroom &amp; Security:</strong> Clean attached bath, 24/7 CCTV surveillance &amp; parking</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="room-diff-cta">
+                  <a href="https://api.whatsapp.com/send?phone=919790633100&text=Hello%20Sethu%20Residency%2C%20I%20would%20like%20to%20book%20a%20Temple%20View%20AC%20Room." target="_blank" rel="noopener noreferrer" class="btn-editorial btn-editorial--primary btn-full">Book Temple View Room</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: Normal Room (Standard) -->
+            <article class="room-diff-card room-diff-card--standard">
+              <div class="room-diff-badge-wrap">
+                <span class="room-diff-badge">QUIET INTERIOR COMFORT</span>
+                <span class="room-diff-badge">AC ROOM</span>
+              </div>
+              <div class="room-diff-media">
+                <img
+                  src="rooms/WhatsApp Image 2026-11-26 at 14.16.41.jpeg"
+                  alt="Sethu Residency Normal AC room with comfortable wooden bed, mirror and wardrobe"
+                  loading="lazy"
+                />
+              </div>
+              <div class="room-diff-content">
+                <div class="room-diff-header">
+                  <span class="room-diff-subtitle">COMFORT &amp; VALUE</span>
+                  <h4 class="room-diff-title">Normal AC Room (Standard Room)</h4>
+                  <p class="body-copy room-diff-desc">
+                    Crafted for peaceful, sound-insulated relaxation after a full day in Madurai. Clean, comfortable, and well-furnished without outside street distractions—ideal for families, business travellers, and restful sleep.
+                  </p>
+                </div>
+                <div class="room-diff-features">
+                  <h5 class="room-diff-features-title">Key Distinctions &amp; Features</h5>
+                  <ul class="room-feature-list">
+                    <li>
+                      <span class="feature-icon" aria-hidden="true">✓</span>
+                      <span><strong>View:</strong> Quiet interior / courtyard layout optimized for undisturbed deep sleep</span>
+                    </li>
+                    <li>
+                      <span class="feature-icon" aria-hidden="true">✓</span>
+                      <span><strong>Climate:</strong> High-efficiency Split Air-Conditioning with remote control</span>
+                    </li>
+                    <li>
+                      <span class="feature-icon" aria-hidden="true">✓</span>
+                      <span><strong>Entertainment &amp; Storage:</strong> Wall-mounted LED TV &amp; full mirrored wooden wardrobe</span>
+                    </li>
+                    <li>
+                      <span class="feature-icon" aria-hidden="true">✓</span>
+                      <span><strong>Family Convenience:</strong> Kids friendly room arrangement with spacious walking room</span>
+                    </li>
+                    <li>
+                      <span class="feature-icon" aria-hidden="true">✓</span>
+                      <span><strong>Amenities:</strong> Clean attached bath, parking available &amp; 24/7 CCTV security</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="room-diff-cta">
+                  <a href="https://api.whatsapp.com/send?phone=919790633100&text=Hello%20Sethu%20Residency%2C%20I%20would%20like%20to%20book%20a%20Normal%20AC%20Room%20(Standard%20Room)." target="_blank" rel="noopener noreferrer" class="btn-editorial btn-editorial--outline btn-full">Book Normal AC Room</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. FEATURED AMENITIES — CROWD PULLER HIGHLIGHT SECTION -->
+    <section id="amenities" class="section-amenities">
+      <div class="container">
+        <div class="amenities-hero-banner reveal-on-scroll">
+          <div class="amenities-badge-top">
+            <span class="amenities-glow-pill">★ GUEST FAVORITES &amp; ESSENTIAL COMFORTS ★</span>
+          </div>
+          <h2 class="amenities-main-title">
+            Designed for Family &amp; Pilgrim Comfort.<br />
+            <em>Every Amenity You Need, Right at Your Stay.</em>
+          </h2>
+          <p class="amenities-main-sub">
+            At Sethu Residency, we prioritize what matters most to travellers: seamless travel assistance, dedicated spaces for kids, safe luggage handling, and roomy family quarters in Madurai.
+          </p>
+        </div>
+
+        <div class="amenities-showcase-grid reveal-on-scroll">
+          <!-- 1. Kids Play Area -->
+          <article class="amenity-card amenity-card--featured">
+            <div class="amenity-card-header">
+              <span class="amenity-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28" aria-hidden="true"><circle cx="12" cy="5" r="3"/><path d="M6.5 9h11M9 20l3-6 3 6M12 9v5"/></svg>
+              </span>
+              <span class="amenity-tag">FAMILY FAVORITE</span>
+            </div>
+            <div class="amenity-card-content">
+              <h3>Kids Friendly</h3>
+              <p class="body-copy">
+                A cheerful, dedicated play space designed for little ones to unwind, play safely, and stay entertained after temple darshans and city travels.
+              </p>
+            </div>
+            <div class="amenity-card-footer">
+              <span class="amenity-check">✓ Safe &amp; engaging for children</span>
+            </div>
+          </article>
+
+          <!-- 2. Family Rooms -->
+          <article class="amenity-card amenity-card--featured">
+            <div class="amenity-card-header">
+              <span class="amenity-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28" aria-hidden="true"><path d="M3 20v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8"/><path d="M5 10V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4"/><circle cx="9" cy="14" r="2"/><circle cx="15" cy="14" r="2"/></svg>
+              </span>
+              <span class="amenity-tag">POPULAR</span>
+            </div>
+            <div class="amenity-card-content">
+              <h3>Spacious Family Rooms</h3>
+              <p class="body-copy">
+                Generously sized air-conditioned accommodations thoughtfully planned with ample floor space for families and pilgrim groups staying together.
+              </p>
+            </div>
+            <div class="amenity-card-footer">
+              <span class="amenity-check">✓ Extra space &amp; comfort for all</span>
+            </div>
+          </article>
+
+          <!-- 3. Travels Available (Pick up and Drop) -->
+          <article class="amenity-card amenity-card--featured">
+            <div class="amenity-card-header">
+              <span class="amenity-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28" aria-hidden="true"><rect x="1" y="5" width="22" height="13" rx="2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/><path d="M1 10h22"/></svg>
+              </span>
+              <span class="amenity-tag">TRAVEL DESK</span>
+            </div>
+            <div class="amenity-card-content">
+              <h3>Travels Available (Pick Up &amp; Drop)</h3>
+              <p class="body-copy">
+                Hassle-free airport, railway station, and bus stand pick-up &amp; drop arrangements. On-demand travel assistance for local sightseeing and temple trips.
+              </p>
+            </div>
+            <div class="amenity-card-footer">
+              <span class="amenity-check">✓ Station &amp; airport transfers available</span>
+            </div>
+          </article>
+
+          <!-- 4. Luggage Trolley Available -->
+          <article class="amenity-card amenity-card--featured">
+            <div class="amenity-card-header">
+              <span class="amenity-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28" aria-hidden="true"><rect x="6" y="6" width="12" height="14" rx="2"/><path d="M10 6V3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3M6 10h12M6 14h12"/><circle cx="8" cy="21" r="1"/><circle cx="16" cy="21" r="1"/></svg>
+              </span>
+              <span class="amenity-tag">CONVENIENCE</span>
+            </div>
+            <div class="amenity-card-content">
+              <h3>Luggage Trolley Available</h3>
+              <p class="body-copy">
+                Effortless baggage handling upon check-in and check-out. Dedicated luggage trolleys ensure seamless transit from vehicle to room without lifting heavy bags.
+              </p>
+            </div>
+            <div class="amenity-card-footer">
+              <span class="amenity-check">✓ Easy heavy luggage handling</span>
+            </div>
+          </article>
+
+          <!-- 5. Separate Cupboards -->
+          <article class="amenity-card amenity-card--featured">
+            <div class="amenity-card-header">
+              <span class="amenity-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="12" y1="3" x2="12" y2="21"/><circle cx="10" cy="12" r="1"/><circle cx="14" cy="12" r="1"/></svg>
+              </span>
+              <span class="amenity-tag">ORGANIZED STAY</span>
+            </div>
+            <div class="amenity-card-content">
+              <h3>Separate Cupboards &amp; Wardrobes</h3>
+              <p class="body-copy">
+                Individual full-sized wooden wardrobes with secure locking compartments, hanging space, and mirrors to keep clothing and valuables neatly arranged.
+              </p>
+            </div>
+            <div class="amenity-card-footer">
+              <span class="amenity-check">✓ Private storage &amp; security</span>
+            </div>
+          </article>
+
+          <!-- 6. Parking & 24/7 CCTV -->
+          <article class="amenity-card amenity-card--featured">
+            <div class="amenity-card-header">
+              <span class="amenity-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="28" height="28" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="3"/></svg>
+              </span>
+              <span class="amenity-tag">SECURITY &amp; ACCESS</span>
+            </div>
+            <div class="amenity-card-content">
+              <h3>Parking &amp; 24/7 CCTV Surveillance</h3>
+              <p class="body-copy">
+                On-site vehicle parking available for guests alongside round-the-clock CCTV monitoring throughout common areas for total peace of mind.
+              </p>
+            </div>
+            <div class="amenity-card-footer">
+              <span class="amenity-check">✓ 24/7 active security &amp; parking</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="amenities-cta-strip reveal-on-scroll">
+          <div class="amenities-cta-text">
+            <h4>Ready to experience comfort in Madurai?</h4>
+            <p>Our reception desk is at your service 24/7 to coordinate airport pick-up, family rooms, and all amenities.</p>
+          </div>
+          <div class="amenities-cta-actions">
+            <a href="https://api.whatsapp.com/send?phone=919790633100&text=Hello%20Sethu%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20family%20rooms%20and%20amenities." target="_blank" rel="noopener noreferrer" class="btn-editorial btn-editorial--primary">
+              Enquire on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. THE EXPERIENCE — HORIZONTAL EDITORIAL SEQUENCE -->
+    <section id="experience" class="section-experience">
+      <div class="container">
+        <div class="experience-header reveal-on-scroll">
+          <p class="editorial-label">04 · THE EXPERIENCE</p>
+          <h2 class="section-heading">Comfort • Stay • Relax<br />in the heart of the city.</h2>
+        </div>
+
+        <div class="experience-sequence">
+          <article class="experience-item experience-item--wide reveal-on-scroll">
+            <span class="exp-num">01</span>
+            <div class="exp-body">
+              <h3>AC Rooms for Restful Stays</h3>
+              <p class="body-copy">
+                Step out of Madurai’s warm daytime streets into air-conditioned rooms at Sethu Residency—built around simple, unhurried comfort.
+              </p>
+            </div>
+            <span class="exp-tag editorial-label">AC ROOMS AVAILABLE</span>
+          </article>
+
+          <article class="experience-item experience-item--offset reveal-on-scroll">
+            <span class="exp-num">02</span>
+            <div class="exp-body">
+              <h3>West Tower Street Address</h3>
+              <p class="body-copy">
+                Located at 25A, West Tower Street, Madurai 625001, placing you right inside the historic city core.
+              </p>
+            </div>
+            <span class="exp-tag editorial-label">MADURAI 625001</span>
+          </article>
+
+          <article class="experience-item experience-item--split reveal-on-scroll">
+            <span class="exp-num">03</span>
+            <div class="exp-body">
+              <h3>24/7 CCTV Surveillance</h3>
+              <p class="body-copy">
+                Continuous 24/7 CCTV surveillance across common areas for a safe, reassuring stay at Sethu Residency.
+              </p>
+            </div>
+            <span class="exp-tag editorial-label">AMENITIES</span>
+          </article>
+
+          <article class="experience-item experience-item--offset reveal-on-scroll">
+            <span class="exp-num">04</span>
+            <div class="exp-body">
+              <h3>Parking Available</h3>
+              <p class="body-copy">
+                Parking available for guests arriving at Sethu Residency, 25A West Tower Street.
+              </p>
+            </div>
+            <span class="exp-tag editorial-label">PARKING AVAILABLE</span>
+          </article>
+
+          <article class="experience-item experience-item--wide reveal-on-scroll">
+            <span class="exp-num">05</span>
+            <div class="exp-body">
+              <h3>Kids &amp; Family Friendly</h3>
+              <p class="body-copy">
+                Comfortable, welcoming, and safe spaces designed for families travelling with children—offering peace of mind and attentive care.
+              </p>
+            </div>
+            <span class="exp-tag editorial-label">KIDS FRIENDLY</span>
+          </article>
+
+          <article class="experience-item experience-item--offset reveal-on-scroll">
+            <span class="exp-num">06</span>
+            <div class="exp-body">
+              <h3>Direct Personal Assistance &amp; WhatsApp</h3>
+              <p class="body-copy">
+                Message us directly on <a href="https://wa.me/919790633100?text=Hello%20Sethu%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20stay%20and%20room%20availability." target="_blank" rel="noopener noreferrer" class="text-link phone-number">WhatsApp: 97906 33 100</a> or call on <a href="tel:+91452333100" class="text-link phone-number">0452 333 100</a> / <a href="tel:+919790633100" class="text-link phone-number">97906 33 100</a> to plan your arrival and stay.
+              </p>
+            </div>
+            <span class="exp-tag editorial-label">WHATSAPP &amp; PHONE</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. MADURAI STORYTELLING — THE CITY BEYOND THE RESIDENCY -->
+    <section id="discover-madurai" class="section-madurai">
+      <div class="container">
+        <div class="madurai-intro reveal-on-scroll">
+          <p class="editorial-label">04 · DISCOVER MADURAI</p>
+          <h2 class="section-heading section-heading--display">
+            Beyond your stay,<br /><em>discover Madurai.</em>
+          </h2>
+          <p class="body-copy madurai-intro-copy">
+            One of the oldest continuously inhabited cities in South India—where towering Dravidian gopurams, Nayak-era arches, jasmine markets, and sacred water tanks shape daily life.
+          </p>
+        </div>
+
+        <!-- 01: The Temple City (Full-Width Horizontal) -->
+        <article class="story-block story-temple reveal-on-scroll">
+          <figure class="story-media-wide">
+            <img
+              src="assets/images/madurai-gopuram-wide.jpg"
+              alt="Sculpted colourful gopuram of Arulmigu Meenakshi Sundaraswarar Temple in Madurai"
+              width="1920"
+              height="1380"
+              loading="lazy"
+            />
+          </figure>
+          <div class="story-caption-bar">
+            <span class="story-num">01 — THE TEMPLE CITY</span>
+            <h3>Arulmigu Meenakshi Sundaraswarar Temple</h3>
+            <p class="body-copy">
+              The spiritual and architectural anchor of Madurai. Fourteen sculpted gopurams rise above concentric pillared corridors, the Golden Lotus Tank, and centuries of living Tamil devotion.
+            </p>
+          </div>
+        </article>
+
+        <!-- 02: Royal Heritage (Asymmetric Vertical + Detail Split) -->
+        <article class="story-block story-palace reveal-on-scroll">
+          <div class="story-palace-text">
+            <span class="story-num">02 — ROYAL HERITAGE</span>
+            <h3>Thirumalai Nayak Palace</h3>
+            <p class="body-copy">
+              Built in 1636 by King Thirumalai Nayak, this 17th-century palace blends Dravidian and Indo-Saracenic proportions—defined by soaring stuccoed pillars and an expansive open courtyard.
+            </p>
+            <figure class="story-palace-detail">
+              <img
+                src="assets/images/thirumalai-palace-pillars.jpg"
+                alt="Grand colonnade and arched corridor inside Thirumalai Nayak Palace, Madurai"
+                width="1920"
+                height="1440"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+          <figure class="story-palace-main">
+            <img
+              src="assets/images/thirumalai-palace.jpg"
+              alt="Courtyard view of Thirumalai Nayakkar Palace in Madurai, Tamil Nadu"
+              width="1920"
+              height="1083"
+              loading="lazy"
+            />
+          </figure>
+        </article>
+
+        <!-- 03: The Living City (Staggered Street & Jasmine Duo) -->
+        <article class="story-block story-living reveal-on-scroll">
+          <div class="story-living-duo">
+            <figure class="living-img-large">
+              <img
+                src="assets/images/madurai-flower-vendor.jpg"
+                alt="Jasmine flower vendor weaving garlands on a street in Madurai"
+                width="1280"
+                height="960"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="living-img-small">
+              <img
+                src="assets/images/madurai-jasmine.jpg"
+                alt="Fresh Madurai Malli jasmine buds tied in traditional strands"
+                width="1417"
+                height="943"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+          <div class="story-living-text">
+            <span class="story-num">03 — THE LIVING CITY</span>
+            <h3>Streets of Fragrance &amp; Craft</h3>
+            <p class="body-copy">
+              Before dawn, baskets of GI-tagged <em>Madurai Malli</em> jasmine fill the old-city lanes alongside handloom Sungudi textiles, brassware workshops, and busy merchant streets around the temple.
+            </p>
+          </div>
+        </article>
+
+        <!-- 04: Culture & History (Editorial Horizontal Frame) -->
+        <article class="story-block story-museum reveal-on-scroll">
+          <div class="story-museum-text">
+            <span class="story-num">04 — CULTURE &amp; HISTORY</span>
+            <h3>Gandhi Memorial Museum</h3>
+            <p class="body-copy">
+              Housed within the historic 17th-century Tamukkam Palace built by Rani Mangammal, the museum preserves archival photographs, letters, and artefacts tracing India’s freedom movement and Madurai’s civic history.
+            </p>
+          </div>
+          <figure class="story-museum-media">
+            <img
+              src="assets/images/gandhi-museum.jpg"
+              alt="Exterior of the Gandhi Memorial Museum at historic Tamukkam Palace, Madurai"
+              width="1920"
+              height="1080"
+              loading="lazy"
+            />
+          </figure>
+        </article>
+
+        <!-- 05: Water & Tradition (Sweeping Panoramic Strip) -->
+        <article class="story-block story-teppakulam reveal-on-scroll">
+          <figure class="story-panoramic">
+            <img
+              src="assets/images/teppakulam-panoramic.jpg"
+              alt="Panoramic view of Vandiyur Mariamman Teppakulam water tank and central mandapam in Madurai"
+              width="1920"
+              height="418"
+              loading="lazy"
+            />
+          </figure>
+          <div class="story-caption-bar">
+            <span class="story-num">05 — WATER &amp; TRADITION</span>
+            <h3>Vandiyur Mariamman Teppakulam</h3>
+            <p class="body-copy">
+              A vast stone-stepped reservoir fed by the Vaigai River, centred on a serene island mandapam—remembered especially for the luminous Float Festival held each winter.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 08. INTERACTIVE MADURAI LOCATION MAP -->
+    <section id="location" class="section-map">
+      <div class="container">
+        <div class="section-header-split reveal-on-scroll">
+          <div>
+            <p class="editorial-label">05 · LOCATION &amp; LANDMARKS</p>
+            <h2 class="section-heading">Madurai, within<br />your reach.</h2>
+          </div>
+          <div class="map-filter-bar" role="group" aria-label="Filter Madurai locations by category">
+            <button type="button" class="map-filter-btn is-active" data-category="all">All</button>
+            <button type="button" class="map-filter-btn" data-category="heritage">Heritage</button>
+            <button type="button" class="map-filter-btn" data-category="culture">Culture</button>
+            <button type="button" class="map-filter-btn" data-category="transport">Transport</button>
+            <button type="button" id="map-view-all" class="map-reset-btn">View All Locations</button>
+          </div>
+        </div>
+
+        <div class="map-layout reveal-on-scroll">
+          <div class="map-canvas-wrap">
+            <div id="madurai-map" class="madurai-map" role="region" aria-label="Interactive map of Sethu Residency and Madurai landmarks"></div>
+            <p class="map-accuracy-note">
+              Sethu Residency is pinned at 25A, West Tower Street, Madurai 625001 (9.9193° N, 78.1175° E). Landmarks are independently selectable with Google Maps directions.
+            </p>
+          </div>
+
+          <aside class="map-sidebar">
+            <div class="map-detail-card" id="map-detail-panel" aria-live="polite">
+              <span class="editorial-label" id="map-detail-cat">SETHU RESIDENCY</span>
+              <h3 id="map-detail-title">Sethu Residency</h3>
+              <p id="map-detail-area" class="map-detail-area">25A, West Tower Street, Madurai 625001</p>
+              <p id="map-detail-desc" class="body-copy">
+                Comfort • Stay • Relax — AC Rooms Available in the historic heart of Madurai, Tamil Nadu.
+              </p>
+              <div class="map-detail-meta">
+                <span id="map-detail-coords" class="editorial-label">9.9193° N, 78.1175° E</span>
+                <a id="map-directions-link" href="https://www.google.com/maps/dir/?api=1&destination=25A,+West+Tower+Street,+Madurai+625001,+Tamil+Nadu,+India" target="_blank" rel="noopener noreferrer" class="btn-editorial btn-editorial--outline">
+                  Get Directions →
+                </a>
+              </div>
+            </div>
+
+            <div class="map-location-list-wrap">
+              <span class="editorial-label">EXPLORE LANDMARKS &amp; TRANSIT</span>
+              <ul id="map-location-list" class="map-location-list">
+                <!-- Populated dynamically by js/script.js -->
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. MADURAI PHOTOGRAPHY — EXPANDING HORIZONTAL PANELS -->
+    <section id="gallery" class="section-gallery">
+      <div class="container">
+        <div class="section-header-split reveal-on-scroll">
+          <div>
+            <p class="editorial-label">06 · PHOTOGRAPHY GALLERY</p>
+            <h2 class="section-heading">Frames of<br />Madurai.</h2>
+          </div>
+          <p class="body-copy section-header-note">
+            Hover or select a panel to expand. Click any expanded frame to open the full-screen lightbox.
+          </p>
+        </div>
+
+        <div class="expanding-gallery reveal-on-scroll" id="expanding-gallery" role="region" aria-label="Madurai photography gallery">
+          <button type="button" class="gallery-panel is-active" data-index="0" aria-label="View Meenakshi Temple Aerial in lightbox">
+            <img src="assets/images/madurai-temple-aerial.jpg" alt="Aerial view of Meenakshi Amman Temple and Madurai skyline" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="editorial-label">01 · HERITAGE</span>
+              <strong>Meenakshi Temple Skyline</strong>
+            </span>
+          </button>
+          <button type="button" class="gallery-panel" data-index="1" aria-label="View Thirumalai Nayak Palace in lightbox">
+            <img src="assets/images/thirumalai-palace-pillars.jpg" alt="Arched colonnade inside Thirumalai Nayak Palace" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="editorial-label">02 · ARCHITECTURE</span>
+              <strong>Thirumalai Nayak Colonnade</strong>
+            </span>
+          </button>
+          <button type="button" class="gallery-panel" data-index="2" aria-label="View Gopuram Detail in lightbox">
+            <img src="assets/images/madurai-gopuram-detail.jpg" alt="Intricate sculpted figures on Meenakshi Temple gopuram" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="editorial-label">03 · CRAFTSMANSHIP</span>
+              <strong>Gopuram Sculptural Detail</strong>
+            </span>
+          </button>
+          <button type="button" class="gallery-panel" data-index="3" aria-label="View Madurai Jasmine Market in lightbox">
+            <img src="assets/images/madurai-flower-vendor.jpg" alt="Traditional Madurai jasmine garland vendor" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="editorial-label">04 · LIVING CITY</span>
+              <strong>Madurai Malli Morning</strong>
+            </span>
+          </button>
+          <button type="button" class="gallery-panel" data-index="4" aria-label="View Sethu Residency AC Room in lightbox">
+            <img src="rooms/WhatsApp Image 2026-11-26 at 14.18.17.jpeg" alt="Sethu Residency AC room with Meenakshi Temple gopuram view" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="editorial-label">05 · SETHU RESIDENCY</span>
+              <strong>AC Room · Temple Gopuram View</strong>
+            </span>
+          </button>
+          <button type="button" class="gallery-panel" data-index="5" aria-label="View Vandiyur Teppakulam in lightbox">
+            <img src="assets/images/teppakulam-panoramic.jpg" alt="Vandiyur Mariamman Teppakulam reservoir" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="editorial-label">06 · TRADITION</span>
+              <strong>Vandiyur Teppakulam</strong>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. SETHU RESIDENCY PHOTO COLLECTION -->
+    <section id="residency-photos" class="section-residency-gallery">
+      <div class="container">
+        <div class="section-header-split reveal-on-scroll">
+          <div>
+            <p class="editorial-label">07 · SETHU RESIDENCY</p>
+            <h2 class="section-heading">Spaces for<br />a comfortable stay.</h2>
+          </div>
+          <p class="body-copy section-header-note">
+            Browse the reception, guest rooms, corridors, stairs, elevator, entrances, and views around the residency.
+          </p>
+        </div>
+
+        <div id="residency-photo-groups" class="residency-photo-groups">
+          <section class="residency-photo-group" aria-labelledby="photo-group-reception">
+            <h3 id="photo-group-reception" class="residency-photo-group-title">Reception &amp; Lobby</h3>
+            <div class="residency-photo-grid">
+              <button type="button" class="residency-photo" data-index="6">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.13 (1).jpeg" alt="Reception desk and welcome area inside Sethu Residency" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">RECEPTION</span><strong>Welcome Desk</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="7">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.13 (2).jpeg" alt="Reception entrance and front desk inside Sethu Residency" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">RECEPTION</span><strong>Reception Entrance</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="8">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.15.jpeg" alt="Reception lobby with a front desk and framed artwork" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">LOBBY</span><strong>Reception Lobby</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="9">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.17 (2).jpeg" alt="Reception counter inside Sethu Residency" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">RECEPTION</span><strong>Reception Counter</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="10">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.19.jpeg" alt="Reception area with a welcome desk at Sethu Residency" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">LOBBY</span><strong>Welcome Area</strong></span>
+              </button>
+            </div>
+          </section>
+
+          <section class="residency-photo-group" aria-labelledby="photo-group-rooms">
+            <h3 id="photo-group-rooms" class="residency-photo-group-title">Guest Rooms</h3>
+            <div class="residency-photo-grid">
+              <button type="button" class="residency-photo" data-index="11">
+                <img src="rooms/WhatsApp Image 2026-11-26 at 14.16.49.jpeg" alt="Air-conditioned guest room at Sethu Residency with a temple view" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ROOMS</span><strong>AC Guest Room</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="12">
+                <img src="rooms/WhatsApp Image 2026-11-26 at 14.16.41.jpeg" alt="Bright AC guest room with a double bed and wooden wardrobe" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ROOMS</span><strong>Double Bed &amp; Wardrobe</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="13">
+                <img src="rooms/WhatsApp Image 2026-11-26 at 14.18.22.jpeg" alt="Guest room with a comfortable bed, television, and side table" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ROOMS</span><strong>Room with Television</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="14">
+                <img src="rooms/WhatsApp Image 2026-11-26 at 14.18.24.jpeg" alt="Air-conditioned guest room with bed and television" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ROOMS</span><strong>Air-Conditioned Comfort</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="15">
+                <img src="rooms/WhatsApp Image 2026-11-26 at 14.18.30.jpeg" alt="Bright guest room with a neatly made double bed" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ROOMS</span><strong>Double Bed Room</strong></span>
+              </button>
+            </div>
+          </section>
+
+          <section class="residency-photo-group" aria-labelledby="photo-group-access">
+            <h3 id="photo-group-access" class="residency-photo-group-title">Corridors &amp; Guest Access</h3>
+            <div class="residency-photo-grid">
+              <button type="button" class="residency-photo" data-index="16">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.14 (1).jpeg" alt="Bright guest corridor at Sethu Residency" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">CORRIDOR</span><strong>Guest Corridor</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="17">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.14 (2).jpeg" alt="Staircase and elevator beside the guest floors" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">STAIRS &amp; ELEVATOR</span><strong>Access to Guest Floors</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="18">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.16 (1).jpeg" alt="Elevator doors and lobby at Sethu Residency" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ELEVATOR</span><strong>Elevator Lobby</strong></span>
+              </button>
+            </div>
+          </section>
+
+          <section class="residency-photo-group" aria-labelledby="photo-group-entrances">
+            <h3 id="photo-group-entrances" class="residency-photo-group-title">Entrances &amp; Signage</h3>
+            <div class="residency-photo-grid">
+              <button type="button" class="residency-photo" data-index="19">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.12 (1).jpeg" alt="Sethu Residency sign above the street entrance" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">SIGN</span><strong>Residency Sign</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="20">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.12.jpeg" alt="Street-level view of Sethu Residency and its entrance" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ENTRANCE</span><strong>Street-Level Entrance</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="21">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.13.jpeg" alt="Street-facing entrance and sign of Sethu Residency" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ENTRANCE</span><strong>West Tower Street Entrance</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="22">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.15 (2).jpeg" alt="Sethu Residency exterior sign viewed from the street" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">SIGN</span><strong>Exterior Signage</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="23">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.16.jpeg" alt="Sethu Residency facade and street entrance" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">FACADE</span><strong>Residency Facade</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="24">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.17 (1).jpeg" alt="Street scene in the West Tower Street neighbourhood" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">NEIGHBOURHOOD</span><strong>West Tower Street</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="25">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.17.jpeg" alt="Sethu Residency name sign on West Tower Street" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">SIGN</span><strong>Street Signage</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="26">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.18 (1).jpeg" alt="Sethu Residency entrance and facade from the street" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ENTRANCE</span><strong>Residency Entrance</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="27">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.19 (2).jpeg" alt="Sethu Residency entrance illuminated at night" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">EVENING</span><strong>Entrance After Dark</strong></span>
+              </button>
+            </div>
+          </section>
+
+          <section class="residency-photo-group" aria-labelledby="photo-group-views">
+            <h3 id="photo-group-views" class="residency-photo-group-title">Madurai from Above</h3>
+            <div class="residency-photo-grid">
+              <button type="button" class="residency-photo" data-index="28">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.14.jpeg" alt="Meenakshi Temple gopuram and Madurai rooftops seen from Sethu Residency" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ROOFTOP VIEW</span><strong>Temple Views from Above</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="29">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.15 (1).jpeg" alt="Close view of a Meenakshi Temple gopuram from Madurai" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">TEMPLE VIEW</span><strong>Meenakshi Temple Gopuram</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="30">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.16 (2).jpeg" alt="Madurai rooftops and Meenakshi Temple viewed from above" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ROOFTOP VIEW</span><strong>Rooftops &amp; Gopurams</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="31">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.18.jpeg" alt="Meenakshi Temple gopuram framed by Madurai rooftops" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ROOFTOP VIEW</span><strong>A Temple in the Cityscape</strong></span>
+              </button>
+              <button type="button" class="residency-photo" data-index="32">
+                <img src="assets/images/WhatsApp Image 2026-12-04 at 13.52.19 (1).jpeg" alt="Panoramic Madurai rooftops and distant temple gopuram" loading="eager" />
+                <span class="residency-photo-caption"><span class="editorial-label">ROOFTOP VIEW</span><strong>Madurai from Above</strong></span>
+              </button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. BOOKING & ENQUIRY — THE SOLE STATIC CARD -->
+    <section id="booking" class="section-booking">
+      <div class="container">
+        <div class="booking-layout reveal-on-scroll">
+          <div class="booking-intro">
+            <p class="editorial-label">08 · STAY ENQUIRIES</p>
+            <h2 class="section-heading">Enquire for<br />your stay.</h2>
+            <p class="body-copy">
+              AC Rooms Available at Sethu Residency. Submit your preferred dates to enquire directly via WhatsApp, or call us for immediate assistance.
+            </p>
+            <div class="booking-assurances">
+              <div>
+                <span class="editorial-label">LANDLINE</span>
+                <p><a href="tel:+91452333100" class="phone-number phone-number--lg">0452 333 100</a></p>
+              </div>
+              <div>
+                <span class="editorial-label">MOBILE</span>
+                <p><a href="tel:+919790633100" class="phone-number phone-number--lg">97906 33 100</a></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- THE SOLE STATIC CARD ON THE ENTIRE WEBSITE -->
+          <div class="booking-static-card">
+            <h3 class="booking-card-title">Stay Enquiry — Sethu Residency</h3>
+            <form id="booking-form" novalidate>
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="checkin-date">Check-in Date</label>
+                  <input type="date" id="checkin-date" name="checkin" required />
+                </div>
+                <div class="form-field">
+                  <label for="checkout-date">Check-out Date</label>
+                  <input type="date" id="checkout-date" name="checkout" required />
+                </div>
+              </div>
+
+              <div id="booking-error" class="form-feedback form-feedback--error" role="alert" hidden></div>
+
+              <div class="booking-submit-row">
+                <button type="submit" class="btn-editorial btn-editorial--primary btn-full" id="booking-submit-btn" aria-busy="false">
+                  <span class="booking-submit-label" aria-live="polite">Check Availability</span>
+                  <span class="booking-loading-spinner" aria-hidden="true"></span>
+                </button>
+                <p class="booking-powered-by">Powered by Sky Rooms</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. LOCATION & CONTACT CLOSING -->
+    <section id="contact" class="section-contact">
+      <div class="container">
+        <div class="contact-diagram reveal-on-scroll" aria-hidden="true">
+          <span class="diagram-node">SETHU RESIDENCY</span>
+          <span class="diagram-line"></span>
+          <span class="diagram-city">25A, West Tower Street · Madurai 625001</span>
+        </div>
+
+        <div class="section-header-split reveal-on-scroll">
+          <div>
+            <p class="editorial-label">09 · CONTACT &amp; DIRECTIONS</p>
+            <h2 class="section-heading">Planning your stay?</h2>
+          </div>
+        </div>
+
+        <div class="contact-grid reveal-on-scroll">
+          <div>
+            <p class="editorial-label">ADDRESS</p>
+            <p class="contact-value">Sethu Residency<br />25A, West Tower Street,<br />Madurai 625001, Tamil Nadu, India.</p>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=25A,+West+Tower+Street,+Madurai+625001,+Tamil+Nadu,+India" target="_blank" rel="noopener noreferrer" class="text-link">
+              Get Directions in Google Maps →
+            </a>
+          </div>
+          <div>
+            <p class="editorial-label">WHATSAPP</p>
+            <p class="contact-value"><a href="https://wa.me/919790633100?text=Hello%20Sethu%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20stay%20arrangements." target="_blank" rel="noopener noreferrer" class="phone-number phone-number--lg">97906 33 100</a></p>
+            <p class="contact-sub">Direct WhatsApp Chat &amp; Booking</p>
+          </div>
+          <div>
+            <p class="editorial-label">CALL (LANDLINE &amp; MOBILE)</p>
+            <p class="contact-value"><a href="tel:+91452333100" class="phone-number phone-number--lg">0452 333 100</a></p>
+            <p class="contact-value"><a href="tel:+919790633100" class="phone-number phone-number--lg">97906 33 100</a></p>
+          </div>
+          <div class="contact-cta-col">
+            <a href="https://api.whatsapp.com/send?phone=919790633100&text=Hello%20Sethu%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20stay%20arrangements." target="_blank" rel="noopener noreferrer" class="btn-editorial btn-editorial--primary">Enquire on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       13. WARM-WHITE EDITORIAL FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">SETHU RESIDENCY</span>
+        <p class="footer-tagline">COMFORT • STAY • RELAX · 25A, West Tower Street, Madurai 625001.</p>
+      </div>
+      <div class="footer-contact-links">
+        <a href="https://wa.me/919790633100?text=Hello%20Sethu%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability." target="_blank" rel="noopener noreferrer" class="phone-number">WhatsApp: 97906 33 100</a>
+        <a href="tel:+91452333100" class="phone-number">0452 333 100</a>
+        <a href="tel:+919790633100" class="phone-number">97906 33 100</a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=25A,+West+Tower+Street,+Madurai+625001,+Tamil+Nadu,+India" target="_blank" rel="noopener noreferrer">Directions</a>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#the-lodge">The Residency</a>
+        <a href="#accommodation">Accommodation</a>
+        <a href="#experience">Experience</a>
+        <a href="#discover-madurai">Discover Madurai</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#location">Location</a>
+        <a href="#booking">Book / Enquire</a>
+      </nav>
+      <div class="footer-meta">
+        <p>&copy; <span id="current-year">2026</span> Sethu Residency, Madurai. All rights reserved.</p>
+        <p class="footer-credits">
+          Madurai landmark photography via Wikimedia Commons (CC BY-SA / CC BY / CC0). Map data &copy; OpenStreetMap contributors.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Fixed Bottom Enquiry Bar -->
+  <div class="mobile-sticky-bar">
+    <a href="#booking" class="mobile-sticky-cta">Enquire · Sethu Residency</a>
+  </div>
+
+  <!-- =========================================================================
+       14. ACCESSIBLE PHOTOGRAPHY LIGHTBOX
+       ========================================================================= -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox" hidden>
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close lightbox">&times;</button>
+      <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-nav--prev" aria-label="Previous image">←</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button type="button" id="lightbox-next" class="lightbox-nav lightbox-nav--next" aria-label="Next image">→</button>
+    </div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <!-- Main Application Script -->
+  <script src="js/script.js?v=20261208-1"></script>
+</body>
+</html>
